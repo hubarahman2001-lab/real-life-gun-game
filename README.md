@@ -1,10 +1,12 @@
-**Live link:** https://hubarahman2001-lab.github.io/real-life-gun-game/
+**Play it here: https://hubarahman2001-lab.github.io/portfolio/play/hallway-hunters/**
 
-# Room Raiders
+# Hallway Hunters
+
+(before: Room Raiders)
 
 Your room, your phone and monsters behind the sofa.
 
-Not open to play at the moment. The page shows a short look at it.
+Hold the phone sideways and allow the camera. Alone: Monster raid. With 2 to 6 phones: Gun game or 1v1 laser tag. On a laptop only Monster raid works, turn with the arrow keys.
 
 ## Copyright
 
